@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Área do Cliente | ONIX</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">
+        <strong>ONIX</strong>
+        <span>Consultoria Contábil</span>
+      </div>
+      <nav>
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="contato.html">Contato</a>
+        <a href="cliente.html" class="btn-area">Área do Cliente</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page">
+    <!-- Login -->
+    <div id="login-box">
+      <h1>Área do Cliente</h1>
+      <p>Acesse com seu e-mail e senha para enviar e receber documentos.</p>
+      <form id="login-form" class="login-form">
+        <input type="email" id="email" placeholder="E-mail" required value="cliente@exemplo.com">
+        <input type="password" id="senha" placeholder="Senha" required value="123456">
+        <button type="submit" class="btn">Entrar</button>
+      </form>
+      <p class="small">Protótipo: qualquer e-mail e senha funcionam. Use os dados preenchidos se quiser.</p>
+    </div>
+
+    <!-- Portal (escondido até o login) -->
+    <div id="portal" style="display:none;">
+      <div class="portal-header">
+        <h1>Olá, Cliente Exemplo</h1>
+        <button id="logout" class="btn-outline">Sair</button>
+      </div>
+
+      <div class="dashboard-cards">
+        <div class="card">
+          <h3>Documentos recentes</h3>
+          <p>3 arquivos disponíveis</p>
+        </div>
+        <div class="card">
+          <h3>Último envio</h3>
+          <p>Balancete_Novembro.pdf</p>
+        </div>
+      </div>
+
+      <h2>Meus Documentos</h2>
+      <div class="doc-list">
+        <div class="doc-item">
+          <span>📄 Balancete_Dezembro_2026.pdf</span>
+          <button class="btn-small">Baixar</button>
+        </div>
+        <div class="doc-item">
+          <span>📄 Guia_DAS_Dezembro.pdf</span>
+          <button class="btn-small">Baixar</button>
+        </div>
+        <div class="doc-item">
+          <span>📄 Folha_Pagamento_Novembro.pdf</span>
+          <button class="btn-small">Baixar</button>
+        </div>
+      </div>
+
+      <h2>Enviar documentos</h2>
+      <div class="upload-area">
+        <p>Arraste arquivos aqui ou clique para selecionar (simulado)</p>
+        <input type="file" multiple style="margin-top:10px;">
+        <button class="btn" style="margin-top:12px;" onclick="alert('Arquivo enviado com sucesso (protótipo)')">Enviar</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>ONIX Consultoria Contábil • Área do Cliente (protótipo)</p>
+    </div>
+  </footer>
+
+  <script src="js/cliente.js"></script>
+</body>
+</html>
