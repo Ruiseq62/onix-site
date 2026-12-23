@@ -5,42 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ONIX Consultoria Contábil</title>
   <link rel="stylesheet" href="css/style.css">
-  <style>
-    .hero-image {
-      width: 100%;
-      height: 520px;
-      background: url('img/hero.jpg') center/cover no-repeat;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-    }
-    .hero-image::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: rgba(6, 47, 56, 0.45);
-    }
-    .hero-content {
-      position: relative;
-      z-index: 2;
-      text-align: center;
-      color: white;
-      max-width: 800px;
-      padding: 0 20px;
-    }
-    .hero-content h1 {
-      font-size: 2.8rem;
-      margin-bottom: 16px;
-      text-shadow: 0 2px 10px rgba(0,0,0,0.3);
-    }
-    .section-image {
-      width: 100%;
-      border-radius: 16px;
-      box-shadow: 0 10px 40px rgba(0,0,0,0.12);
-      margin: 20px 0;
-    }
-  </style>
 </head>
 <body>
   <header>
@@ -62,42 +26,34 @@
     </div>
   </header>
 
-  <div class="hero-image">
-    <div class="hero-content">
+  <section class="hero">
+    <div class="container">
       <h1>Contabilidade que simplifica a gestão da sua empresa</h1>
-      <p style="font-size:1.2rem; margin-bottom:28px;">Soluções contábeis precisas, atendimento próximo e segurança para o seu negócio.</p>
+      <p>Soluções contábeis precisas, atendimento próximo e segurança para o seu negócio crescer com tranquilidade.</p>
       <a href="contato.html" class="btn">Agende uma conversa</a>
     </div>
-  </div>
+  </section>
 
   <section>
     <div class="container">
       <h2>Nossos principais serviços</h2>
       <p class="section-subtitle">Atendimento completo para empresas de todos os portes</p>
-      <img src="img/servicos.jpg" alt="Serviços ONIX" class="section-image">
+      <div class="cards">
+        <div class="card">
+          <h3>Contabilidade Empresarial</h3>
+          <p>Escrituração, balancetes e demonstrações contábeis com qualidade e pontualidade.</p>
+        </div>
+        <div class="card">
+          <h3>Departamento Fiscal</h3>
+          <p>Apuração de impostos, obrigações acessórias e orientação tributária.</p>
+        </div>
+        <div class="card">
+          <h3>Folha de Pagamento</h3>
+          <p>Departamento pessoal completo, desde a admissão até o eSocial.</p>
+        </div>
+      </div>
       <div style="text-align:center; margin-top:30px;">
         <a href="servicos.html" class="btn-outline">Ver todos os serviços</a>
-      </div>
-    </div>
-  </section>
-
-  <section style="background:white;">
-    <div class="container">
-      <h2>Sobre a ONIX</h2>
-      <img src="img/sobre.jpg" alt="Sobre a ONIX" class="section-image">
-      <div style="text-align:center; margin-top:30px;">
-        <a href="sobre.html" class="btn-outline">Conheça nossa história</a>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="container" style="text-align:center;">
-      <h2>Área do Cliente</h2>
-      <p class="section-subtitle">Troque documentos de forma segura e organizada</p>
-      <img src="img/portal.jpg" alt="Área do Cliente" class="section-image" style="max-width:900px; margin:0 auto;">
-      <div style="margin-top:30px;">
-        <a href="cliente.html" class="btn">Acessar Área do Cliente</a>
       </div>
     </div>
   </section>
@@ -107,7 +63,6 @@
       <p><strong>ONIX Consultoria Contábil</strong></p>
       <p>Rua Dr. César, 1161 - 8º andar - sala 803 • Santana - São Paulo-SP</p>
       <p>(11) 3313-5201 • contabil@onixcontabil.cnt.br</p>
-      <p class="small">Protótipo usando as maquetes visuais geradas</p>
     </div>
   </footer>
 </body>
