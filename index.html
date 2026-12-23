@@ -4,66 +4,44 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ONIX Consultoria Contábil</title>
-  <link rel="stylesheet" href="css/style.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, sans-serif; background: #f5f7f8; }
+    header { background: #062F38; padding: 16px 0; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+    header .container { display: flex; justify-content: space-between; align-items: center; }
+    .logo { color: white; text-decoration: none; font-weight: 700; font-size: 1.4rem; }
+    nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: 500; }
+    nav a.btn { background: #1A8A9C; padding: 8px 16px; border-radius: 6px; }
+    .page { padding: 40px 0; text-align: center; }
+    .page img { max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,0.15); }
+    h1 { color: #0A4D5C; margin-bottom: 20px; }
+    footer { background: #041E24; color: white; text-align: center; padding: 30px 0; margin-top: 40px; font-size: 0.9rem; }
+  </style>
 </head>
 <body>
   <header>
     <div class="container">
-      <a href="index.html" class="logo">
-        <div class="logo-mark">X</div>
-        <div class="logo-text">
-          <strong>ONIX</strong>
-          <span>Consultoria Contábil</span>
-        </div>
-      </a>
+      <a href="index.html" class="logo">ONIX Consultoria Contábil</a>
       <nav>
         <a href="index.html">Início</a>
         <a href="sobre.html">Sobre</a>
         <a href="servicos.html">Serviços</a>
         <a href="contato.html">Contato</a>
-        <a href="cliente.html" class="btn-area">Área do Cliente</a>
+        <a href="cliente.html" class="btn">Área do Cliente</a>
       </nav>
     </div>
   </header>
 
-  <section class="hero">
+  <div class="page">
     <div class="container">
-      <h1>Contabilidade que simplifica a gestão da sua empresa</h1>
-      <p>Soluções contábeis precisas, atendimento próximo e segurança para o seu negócio crescer com tranquilidade.</p>
-      <a href="contato.html" class="btn">Agende uma conversa</a>
+      <h1>ONIX Consultoria Contábil</h1>
+      <img src="img/hero.jpg" alt="Home ONIX">
     </div>
-  </section>
-
-  <section>
-    <div class="container">
-      <h2>Nossos principais serviços</h2>
-      <p class="section-subtitle">Atendimento completo para empresas de todos os portes</p>
-      <div class="cards">
-        <div class="card">
-          <h3>Contabilidade Empresarial</h3>
-          <p>Escrituração, balancetes e demonstrações contábeis com qualidade e pontualidade.</p>
-        </div>
-        <div class="card">
-          <h3>Departamento Fiscal</h3>
-          <p>Apuração de impostos, obrigações acessórias e orientação tributária.</p>
-        </div>
-        <div class="card">
-          <h3>Folha de Pagamento</h3>
-          <p>Departamento pessoal completo, desde a admissão até o eSocial.</p>
-        </div>
-      </div>
-      <div style="text-align:center; margin-top:30px;">
-        <a href="servicos.html" class="btn-outline">Ver todos os serviços</a>
-      </div>
-    </div>
-  </section>
+  </div>
 
   <footer>
-    <div class="container">
-      <p><strong>ONIX Consultoria Contábil</strong></p>
-      <p>Rua Dr. César, 1161 - 8º andar - sala 803 • Santana - São Paulo-SP</p>
-      <p>(11) 3313-5201 • contabil@onixcontabil.cnt.br</p>
-    </div>
+    <p>ONIX Consultoria Contábil • Rua Dr. César, 1161 - São Paulo-SP • (11) 3313-5201</p>
   </footer>
 </body>
 </html>
